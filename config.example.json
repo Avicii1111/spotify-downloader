@@ -1,0 +1,15 @@
+{
+  "maxConcurrentDownloads": 1,
+  "createArtistFolders": false,
+  "createAlbumFolders": true,
+  "createPlaylistFolders": true,
+  "fileNamingFormat": "{title} - {artist}.{output-ext}",
+  "audioProviders": ["youtube-music", "youtube", "soundcloud", "bandcamp"],
+  "spotifyMetadataHelper": "spotify-track-metadata.js",
+  "recordingRunner": "download_recording.py",
+  "progressPython": "spotdl-venv/Scripts/python.exe",
+  "progressRunner": "spotdl-progress.py",
+  "cookieFile": "Private/youtube-cookies.txt",
+  "youtubeSessionHelper": "youtube-session.js",
+  "youtubeSyncPairing": "Private/youtube-sync-pairing.json"
+}

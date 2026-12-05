@@ -1,0 +1,1 @@
+{"manifest_version":3,"name":"YouTube Cookie Sync for Spotify","version":"1.0.0","permissions":["cookies","storage","alarms"],"host_permissions":["https://*.youtube.com/*","http://127.0.0.1/*"],"background":{"service_worker":"worker.js"},"options_page":"options.html","action":{"default_popup":"options.html"},"incognito":"not_allowed"}

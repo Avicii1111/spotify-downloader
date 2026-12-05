@@ -1,0 +1,16 @@
+/config.json
+/Private/
+/Logs/
+/Backups/
+/spotdl-venv/
+/download-server.pid
+__pycache__/
+*.py[cod]
+*.log
+*.mp3
+*.mp4
+*.wav
+*.flac
+.env
+.env.*
+*cookies*.txt
