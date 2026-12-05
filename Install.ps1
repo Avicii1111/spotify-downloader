@@ -19,7 +19,7 @@ if (!(Test-Path -LiteralPath $spotifyCli -PathType Leaf)) {
     throw 'Install the Spotify desktop app from spotify.com first and sign in.'
 }
 
-$spicetify = (Get-Command spicetify.exe -CommandType Application).Source
+$spicetify = (Get-Command spicetify.exe -CommandType Application -TotalCount 1).Source
 $spicetifyDirectory = (Invoke-Checked $spicetify @('path', 'userdata') | Select-Object -Last 1).Trim()
 if (!(Test-Path -LiteralPath $spicetifyDirectory -PathType Container)) {
     throw 'Run Spicetify once to initialize its configuration and try again.'
